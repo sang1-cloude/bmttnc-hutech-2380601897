@@ -1,3 +1,5 @@
 # Compiled Python files
 *.pyc
+__pycache__/lab-05/ssl/certificates/*.key
+.venv/
 __pycache__/
